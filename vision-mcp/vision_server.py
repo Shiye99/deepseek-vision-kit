@@ -25,8 +25,9 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 from urllib.parse import urlparse
 
-WORKER = Path(__file__).resolve().parent / "mlx_vlm_worker.py"
-PYTHON = Path(__file__).resolve().parent / "qwen_venv" / "bin" / "python"
+# 后端 worker 与 python 可通过环境变量覆盖（GGUF 平台由 install.sh 指定）
+WORKER = Path(os.environ.get("VISION_WORKER", str(Path(__file__).resolve().parent / "mlx_vlm_worker.py")))
+PYTHON = Path(os.environ.get("VISION_PYTHON", str(Path(__file__).resolve().parent / "qwen_venv" / "bin" / "python")))
 
 
 def _decode_image_url(url: str) -> bytes:
