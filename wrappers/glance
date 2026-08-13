@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# agent-vision-toolkit CLI wrapper - 用本地视觉服务器，无需云端 API
+export VISION_BASE_URL="http://127.0.0.1:19101"
+export VISION_API_KEY="local"
+export VISION_MODEL="local-qwen3-vl-2b"
+export LANG="zh"
+AVT_ROOT="__USER_HOME__/.local/share/agent-vision-toolkit"
+exec "$AVT_ROOT/qwen_venv/bin/python" "$AVT_ROOT/bin/glance" "$@"

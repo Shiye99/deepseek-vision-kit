@@ -1,0 +1,7 @@
+# 本地模型权重与虚拟环境不上传
+*.safetensors
+*.gguf
+qwen_venv/
+__pycache__/
+*.pyc
+.DS_Store

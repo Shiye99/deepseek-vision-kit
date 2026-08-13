@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "vision": {
+      "type": "local",
+      "command": [
+        "__USER_HOME__/.config/opencode/vision-mcp/qwen_venv/bin/python",
+        "__USER_HOME__/.config/opencode/vision-mcp/mcp_server.py"
+      ],
+      "enabled": true,
+      "timeout": 300000
+    },
+    "qwen-mm-plugins-core": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "--from",
+        "qwen-mm-plugins[core] @ git+https://github.com/QwenLM/Qwen-MM-Plugins.git@qwen-mm-plugins-core-v1.0.1",
+        "qwen-mm-plugins-core"
+      ],
+      "enabled": true,
+      "timeout": 30000
+    }
+  }
+}

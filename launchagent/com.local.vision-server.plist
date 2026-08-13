@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.local.vision-server</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>__USER_HOME__/.config/opencode/vision-mcp/qwen_venv/bin/python</string>
+        <string>__USER_HOME__/.local/share/agent-vision-toolkit/vision_server.py</string>
+        <string>--port</string>
+        <string>19101</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/vision_server.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/vision_server.log</string>
+</dict>
+</plist>
